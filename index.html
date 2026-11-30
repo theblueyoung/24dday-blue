@@ -735,7 +735,7 @@ if(x.t==='call')b=`<h2>${x.v}에 전화할까요?</h2><p class="sb">실제 앱�
 if(x.t==='reg')b=`<h2>업체 등록 문의</h2><p class="sb">${SV[S.svc].n} 업체 정보를 남겨주시면 담당자가 연락드려요.</p><label>업체명</label><input id="rn"><label>연락처</label><input id="rp" type="tel" inputmode="tel"><label>활동 지역</label><input id="ra" placeholder="예: 서울 송파구, 성남 분당구"><button class="btn" data-a="regs">문의 보내기</button>`;
 h.innerHTML='<div role="dialog" aria-modal="true"><button class="shx" data-a="close" aria-label="닫기">'+ic('x',2.4)+'</button>'+b+'</div>';h.style.display='flex'}
 
-function render(){clearTimeout(render.lt);setToday();save();if(S.pg==='land')render.lt=setTimeout(()=>{if(S.pg==='land')landGo()},2800);const o=['land','intro','auth','onb'].includes(S.pg);$('#scr').classList.toggle('arrive',S.pg!==render.pp);render.pp=S.pg;$('#scr').innerHTML=P[S.pg]();
+function render(){clearTimeout(render.lt);setToday();save();if(S.pg==='land')render.lt=setTimeout(()=>{if(S.pg==='land')landGo()},2800);const o=['land','intro','auth','onb'].includes(S.pg);const nw=S.pg!==render.pp;$('#scr').classList.toggle('arrive',nw);render.pp=S.pg;$('#scr').innerHTML=P[S.pg]();if(nw)$('#scr').scrollTop=0; // 다른 화면으로 넘어가면 맨 위부터
 const T=[['home','홈'],['tl','일정'],['fund','자금'],['svc','서비스'],['my','마이']],cur={q:'svc'}[S.pg]||S.pg;
 const nv=$('#nv'),ni=T.findIndex(t=>t[0]===cur),pi=render.ni??ni;render.ni=ni;
 nv.style.display=o?'none':'flex';nv.style.setProperty('--i',pi);
