@@ -1,0 +1,6 @@
+# 버셀에는 앱에 필요한 파일만 올려요 (설정·기획 문서·캡처 제외)
+/*
+!index.html
+!manifest.webmanifest
+!sw.js
+!icons
