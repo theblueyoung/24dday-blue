@@ -17,7 +17,7 @@
 :root{color-scheme:light;--bg:#fff;--gy:#F2F4F6;--cd:#fff;--ink:#191F28;--ink2:#4E5968;--sub:#8B95A1;--mute:#B0B8C1;--ln:#E5E8EB;--p:#3D5AFE;--pd:#3D5AFE;--pdd:#0F1B2D;--lav:#ECEFFF;--co:#D9463E;--gn:#0B8A60;--gnl:#E3F5EC;--offb:#FFEBEE;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html{height:100%}
-body{margin:0;height:100%;background:var(--gy);color:var(--ink);font:16px/1.5 "Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;letter-spacing:-.2px}
+body{margin:0;height:100%;background:var(--gy);color:var(--ink);font:16px/1.5 "Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;letter-spacing:0;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
 #app{position:relative;max-width:430px;height:100%;margin:0 auto;display:flex;flex-direction:column;background:var(--bg);overflow:hidden}
 #scr{flex:1;overflow-y:auto;padding-bottom:32px}
 h1{font-size:26px;line-height:1.35;margin:6px 0 0;font-weight:700}
@@ -222,7 +222,7 @@ body{background:radial-gradient(ellipse at 15% 10%,#F3F5F8 0,transparent 35%),ra
 .c.g-dn{background:rgba(255,255,255,.6)}
 /* 상단 */
 .top{padding:14px 18px 10px}
-.logo svg{filter:drop-shadow(0 6px 10px rgba(0,0,0,.3))}
+.logo svg{filter:none}
 .inv{background:rgba(255,255,255,.7);border:1px solid #fff;color:#3D5AFE}
 .bell{background:rgba(255,255,255,.6);border:1px solid #fff;color:#3D5AFE}
 .bell.off{border-color:#FFD6DC}
@@ -248,10 +248,10 @@ body{background:radial-gradient(ellipse at 15% 10%,#F3F5F8 0,transparent 35%),ra
 /* 하단 메뉴: 진한 보라 띠 + 선택된 탭 위로 볼록 솟은 곡선과 동그라미가 미끄러지듯 움직임 */
 nav{position:relative;z-index:3;background:#0F1B2D;border-top:0;padding:10px 6px 6px;--i:0}
 nav button{position:relative;z-index:1;color:#8C9AB0;gap:3px;padding:4px 0}
-nav button svg{transition:transform .35s cubic-bezier(.3,1.4,.5,1),color .2s}
+nav button svg{transition:transform .35s cubic-bezier(.23,1,.32,1),color .2s}
 nav button.on{color:#fff!important;font-weight:700}
 nav button.on svg{transform:translateY(-19px);color:#fff}
-.nbump{position:absolute;top:-23px;left:calc(6px + (100% - 12px) * (var(--i) + .5) / 5);width:150px;height:24px;margin-left:-75px;pointer-events:none;transition:left .35s cubic-bezier(.3,1.2,.5,1)}
+.nbump{position:absolute;top:-23px;left:calc(6px + (100% - 12px) * (var(--i) + .5) / 5);width:150px;height:24px;margin-left:-75px;pointer-events:none;transition:left .35s cubic-bezier(.23,1,.32,1)}
 .nbump svg{display:block;width:100%;height:100%}
 .nbump i{position:absolute;left:50%;top:5px;width:50px;height:50px;margin-left:-25px;border-radius:50%;background:linear-gradient(145deg,#FFFFFF,#E6EBF2);box-shadow:0 6px 16px rgba(0,0,0,.45)}
 #scr{padding-bottom:52px}
@@ -316,7 +316,7 @@ body{background:#E9EDF2}
 .big{letter-spacing:-2.4px}
 .inv,.bell{background:#fff;border:1px solid rgba(24,33,47,.08)}
 .btn{background:#3D5AFE;box-shadow:none;transition:transform .16s cubic-bezier(.23,1,.32,1),background .2s}
-.btn:active,.bo:active,.pb:active,.hbt:active{transform:scale(.97)}
+.btn:active,.bo:active,.pb:active,.hbt:active{transform:scale(.96)}
 .btn.lv{background:#ECEFFF;color:#3D5AFE}
 .bo,.pb,.hbt{transition:transform .16s cubic-bezier(.23,1,.32,1)}
 .cb.on{background:#0B8A60;border-color:#0B8A60}
@@ -362,7 +362,7 @@ nav button.on svg{color:#fff}
 .shs{display:block;margin-top:2px;font-size:13px;font-weight:500}
 .cnt{font-size:14px}
 .c>.more:last-child{margin:6px 0 -12px}
-.cb{transition:transform .16s var(--ease-out),background .2s,border-color .2s}.cb:active{transform:scale(.9)}
+.cb{transition:transform .16s var(--ease-out),background .2s,border-color .2s}.cb:active{transform:scale(.96)}
 .fs-top{display:block;margin-top:0}
 .fs-num{letter-spacing:-1.2px}
 .fs-gap{display:inline-block;margin:12px 0 0;padding:7px 12px;border-radius:10px;font-weight:500;text-align:left;color:#7A3A35;line-height:1.4}
@@ -401,6 +401,19 @@ nav button.on svg{color:#fff}
 @keyframes hin{from{opacity:0;transform:translateY(10px)}}
 @keyframes mline{from{transform:scaleX(0)}}
 @media(prefers-reduced-motion:reduce){.arrive>.hero,.arrive>.c,.arrive .st::before,.arrive .fs-bar i{animation:none}.cb,.sr{transition:none}}
+/* ── UI 점검 반영 (2026-11-30): 4px 여백, 글자 7단계·굵기 정리, 누르는 영역 44px, 빨강은 오류에만 ── */
+.top{padding:16px 16px 8px}
+.hero{padding:24px 20px 20px}.hsub{margin-top:8px;font-weight:400}.hsub b{font-weight:700}
+.c{padding:24px 20px!important}.shd{margin-bottom:12px}.shs{font-weight:400}
+.fs-gap{padding:8px 12px;font-weight:400}
+.sr{padding:12px;border-radius:8px}.sr-h b{font-size:15px}.sr-h em{font-size:13px}
+.li small,.st span{font-size:13px}
+.logo{font-weight:700}.cnt,.inv b,.st.cur b{font-weight:700}
+.hbt,.inv{position:relative}.hbt::after,.inv::after,.bell::after{content:"";position:absolute;inset:-5px 0}
+.bell::after{inset:-2px}
+.mk{font-size:13px}.av{font-weight:700}
+.bell .nd{background:#3D5AFE;font-size:13px;font-weight:700;min-width:20px;height:20px;border-radius:10px}
+h1,h2,.sh2,.aut{text-wrap:balance}p,small,.sr-t,.sb{text-wrap:pretty}
 </style></head>
 <body><div id="app"><div id="scr"></div><nav id="nv"></nav><div id="sh"></div><button id="bn" data-a="ntl" aria-live="polite"></button><div id="tt"></div></div>
 <script>
@@ -634,7 +647,7 @@ return`<div class="c"><div class="shd"><div class="sh2">이사 자금</div><a da
 <div class="fs-lg">${N.map((n,i)=>`<div><i style="background:${C[i]}"></i><span>${n}</span><b>${won(seg[i])}</b></div>`).join('')}</div></div>`}
 P.home=()=>{const L=vis(),n=L.filter(done).length,pct=Math.round(n/L.length*100),cs=curStg(),T=L.filter(e=>sof(e)===cs.k),td=T.filter(done).length,U=T.filter(e=>!done(e)),d=dday();
 return`<div class="top"><div class="logo">${LOGO}24dday</div><div class="row" style="gap:8px">
-<button class="inv" data-a="inv" aria-label="일정 함께 관리할 사람 초대하기"><span class="ip">${ic('uplus',2)}</span><span>공유 <b>${S.pp.length}</b>명 참여중</span></button>
+<button class="inv" data-a="inv" aria-label="일정 함께 관리할 사람 초대하기"><span class="ip">${ic('uplus',2)}</span><span>공유 <b>${S.pp.length}</b>명 참여 중</span></button>
 <button class="bell ${S.bell?'':'off'}" data-a="ntl" aria-label="알림 목록${S.bell?'':' (알림 꺼짐)'}">${S.bell&&notes().filter(n=>!S.rd[n.k]).length?`<span class="nd">${notes().filter(n=>!S.rd[n.k]).length}</span>`:''}${S.bell?ic('bell',2):BELLOFF}</button></div></div>
 <div class="hero"><div class="htop"><div class="hs">잔금일 ${md(S.base)} (${'일월화수목금토'[new Date(S.base).getUTCDay()]})</div><button class="hbt" data-a="addr">수정</button></div><div class="big">${d>0?'D-'+d:d===0?'D-day':'D+'+(-d)}</div>
 <p class="hsub">할 일 ${L.length}개 중 ${n}개 끝냈어요<b>${pct}%</b></p>

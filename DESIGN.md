@@ -74,7 +74,7 @@ typography:
   brand:
     fontFamily: "Pretendard Variable, Pretendard, Apple SD Gothic Neo, Noto Sans KR, Malgun Gothic, sans-serif"
     fontSize: "21px"
-    fontWeight: 800
+    fontWeight: 700
   dday-unit:
     fontFamily: "Pretendard Variable, Pretendard, Apple SD Gothic Neo, Noto Sans KR, Malgun Gothic, sans-serif"
     fontSize: "20px"
@@ -108,7 +108,7 @@ typography:
     fontWeight: 600
   caption:
     fontFamily: "Pretendard Variable, Pretendard, Apple SD Gothic Neo, Noto Sans KR, Malgun Gothic, sans-serif"
-    fontSize: "12.5px"
+    fontSize: "13px"
     fontWeight: 400
     lineHeight: 1.3
   nav-label:
@@ -258,6 +258,8 @@ components:
 - **Title** (700, 18px): 카드 제목.
 - **Button** (700, 17px; 시작 화면 흰 버튼 18px).
 - **Body** (400, 16px, 1.5) / **List item** (600, 15px) / **Label** (600, 14px) / **Caption** (400~600, 12.5~13px) / **Nav** (600, 11px).
+
+**The Seven Steps Rule (2026-11-30).** 홈 글자 크기는 13·14·15·18·21·30·56px 일곱 단계, 굵기는 400·600·700이고 800은 D-day와 큰 금액에만 써요. 14px 아래 글씨는 자간 0이에요. 여백은 4의 배수(카드 24/20, 히어로 24/20, 칩 8/12)예요. 누르는 곳은 겉모양이 작아도 보이지 않는 여백으로 44px을 채워요. 알림 개수 배지는 인디고예요(빨강은 오류에만).
 
 ### Named Rules
 **The 14px Floor Rule.** 읽어야 하는 문장은 14px 이상. 12.5~13px는 날짜·범례 같은 부가 정보에만 써요.
