@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>파랑 시안 비교</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{--ink:#18212F;--sub:#5F6B7A}
+*{box-sizing:border-box}
+body{margin:0;padding:24px 16px 40px;background:#E9EDF2;font:15px/1.5 "Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;color:var(--ink)}
+h1{font-size:20px;margin:0 0 4px}p.lead{margin:0 0 14px;color:var(--sub);font-size:14px}
+.tabs{display:flex;gap:8px;margin-bottom:18px;flex-wrap:wrap}
+.tabs button{border:0;border-radius:18px;padding:8px 16px;background:#fff;color:var(--ink);font:600 14px inherit;cursor:pointer}
+.tabs button.on{background:var(--ink);color:#fff}
+.wrap{display:flex;flex-wrap:wrap;gap:22px;justify-content:center}
+.opt{width:390px;max-width:100%}
+.opt h2{display:flex;align-items:center;gap:8px;font-size:16px;margin:0}
+.opt h2 i{width:18px;height:18px;border-radius:5px;display:inline-block}
+.opt .d{font-size:13px;color:var(--sub);margin:2px 0 10px;min-height:40px}
+iframe{width:390px;max-width:100%;height:780px;border:0;border-radius:28px;background:#fff;box-shadow:0 12px 30px -18px rgba(0,0,0,.35)}
+</style></head>
+<body>
+<h1>브랜드 파랑 시안 3가지</h1>
+<p class="lead">네이비 버전에서 메인 색만 바꿨어요. 아래 버튼으로 화면을 바꿔 볼 수 있고, 시안 안에서도 눌러 볼 수 있어요. (앱에는 아직 적용 안 함)</p>
+<div class="tabs" id="tabs"><button class="on" data-p="home">홈</button><button data-p="tl">일정</button><button data-p="fund">자금</button><button data-p="svc">서비스</button><button data-p="my">마이</button></div>
+<div class="wrap" id="wrap"></div>
+<script>
+// 각 시안: 메인, 진한 쪽, 히어로 위/아래, 연한 바탕, 조금 진한 연한 바탕
+const O=[
+ {t:'A. 코발트 블루',hex:'#2B6BF3',d:'토스보다 살짝 진하고 단단해요. 가장 무난하고 믿음직해요.',m:'#2B6BF3',dk:'#1F56D1',h1:'#3A78F5',h2:'#1F56D1',tint:'#EAF1FE',tint2:'#D6E4FD'},
+ {t:'B. 딥 블루',hex:'#1E5EFF',d:'더 선명하고 또렷해요. 화면에 힘이 생기지만 조금 강해요.',m:'#1E5EFF',dk:'#1449D6',h1:'#3470FF',h2:'#1449D6',tint:'#E9F0FF',tint2:'#D3E0FF'},
+ {t:'C. 인디고 블루',hex:'#3D5AFE',d:'보라 쪽으로 살짝 기울었어요. 퍼플 버전과 이어지는 느낌이에요.',m:'#3D5AFE',dk:'#2C45D9',h1:'#5068FE',h2:'#2C45D9',tint:'#ECEFFF',tint2:'#D9DFFF'}];
+const MAP=o=>({'#1F3554':o.m,'#16263D':o.dk,'#22395A':o.dk,'#2C4A72':o.h1,'#EBF0F6':o.tint,'#DFE6EF':o.tint2,'#3A5378':'rgba(255,255,255,.35)'});
+const EXTRA=o=>`.hero,.dk,.eb{background:linear-gradient(160deg,${o.h1} 0%,${o.h2} 100%)!important;box-shadow:0 18px 32px -20px rgba(0,0,0,.45)}
+.st.cur i{background:${o.dk}!important;border-color:#fff!important}
+.nbump i{background:${o.m}!important}nav button.on svg{color:#fff!important}
+.fs-it u i{background:${o.m}!important}
+.pc b{color:#fff!important}.yb i{background:#fff!important}
+.st.dn i,.st.dn::before,.st.cur::before{background:#fff!important;border-color:#fff!important}.st.dn b{color:#fff!important}`;
+let page='home';
+function skin(f,o){const w=f.contentWindow,d=f.contentDocument;if(!w||!w.act)return;
+ const M=MAP(o);d.querySelectorAll('style').forEach(s=>{if(s.dataset.skin)return;s.textContent=s.textContent.replace(/#[0-9A-Fa-f]{6}\b/g,h=>M[h.toUpperCase()]||h)});
+ if(!d.querySelector('style[data-skin]')){const st=d.createElement('style');st.dataset.skin=1;st.textContent=EXTRA(o);d.head.appendChild(st)}
+ // 하단 메뉴 곡선, 로고 등 그림 안의 색도 바꿈
+ const fix=()=>d.querySelectorAll('[fill],[stop-color]').forEach(n=>['fill','stop-color'].forEach(a=>{const v=n.getAttribute(a);if(v&&M[v.toUpperCase()])n.setAttribute(a,M[v.toUpperCase()])}));
+ fix();new MutationObserver(fix).observe(d.body,{childList:true,subtree:true});
+}
+function go(f){const w=f.contentWindow;if(!w.act)return;try{w.localStorage.removeItem('24dday:mock')}catch(_){}
+ const bn=f.contentDocument.querySelector('#bn');if(bn)bn.style.display='none';w.act('go',{p:page})}
+const wrap=document.getElementById('wrap');
+O.forEach(o=>{const s=document.createElement('section');s.className='opt';
+ s.innerHTML=`<h2><i style="background:${o.hex}"></i>${o.t} <small style="font-weight:500;color:#5F6B7A">${o.hex}</small></h2><p class="d">${o.d}</p>`;
+ const f=document.createElement('iframe');f.title=o.t+' 시안';f.src='blue-options-base.html?mock='+o.hex.slice(1);
+ f.onload=()=>{const w=f.contentWindow;try{w.localStorage.removeItem('24dday:mock')}catch(_){}w.act('login');skin(f,o);go(f)};
+ s.appendChild(f);wrap.appendChild(s)});
+document.getElementById('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;page=b.dataset.p;
+ document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('iframe').forEach(go)});
+</script>
+</body></html>

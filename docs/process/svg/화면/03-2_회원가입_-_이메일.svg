@@ -1,0 +1,98 @@
+<svg width="430" height="884" viewBox="0 0 430 884" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="03-2 &#237;&#154;&#140;&#236;&#155;&#144;&#234;&#176;&#128;&#236;&#158;&#133; - &#236;&#157;&#180;&#235;&#169;&#148;&#236;&#157;&#188;" filter="url(#filter0_d_22_4216)">
+<g clip-path="url(#clip0_22_4216)">
+<rect width="390" height="844" transform="translate(20)" fill="white"/>
+<g id="Background" clip-path="url(#clip1_22_4216)">
+<rect width="390" height="844" transform="translate(20)" fill="white"/>
+<g id="Button - &#236;&#149;&#158; &#237;&#153;&#148;&#235;&#169;&#180;&#236;&#156;&#188;&#235;&#161;&#156;">
+<g id="SVG" clip-path="url(#clip2_22_4216)">
+<path id="Vector" d="M62.4 24H49.6C44.2981 24 40 28.2981 40 33.6V46.4C40 51.7019 44.2981 56 49.6 56H62.4C67.7019 56 72 51.7019 72 46.4V33.6C72 28.2981 67.7019 24 62.4 24Z" fill="url(#paint0_linear_22_4216)"/>
+<path id="Vector_2" d="M59.6001 33.1998V30.7998H62.1601V35.5998" fill="white"/>
+<path id="Vector_3" d="M46 40.4001L56 31.6001L66 40.4001" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke="white"/>
+<path id="Vector_4" d="M48.7998 38.7998V47.9998C48.7998 48.3181 48.9262 48.6233 49.1513 48.8483C49.3763 49.0734 49.6815 49.1998 49.9998 49.1998H61.9998C62.3181 49.1998 62.6233 49.0734 62.8483 48.8483C63.0734 48.6233 63.1998 48.3181 63.1998 47.9998V38.7998" stroke-width="2.08" stroke-linejoin="round" stroke="white"/>
+<path id="Vector_5" d="M52.1602 42.8799L54.8002 45.5199L59.7602 40.3999" stroke-width="2.24" stroke-linecap="round" stroke-linejoin="round" stroke="#FFD43B"/>
+</g>
+<text id="24dday" fill="#191F28" style="white-space: pre" xml:space="preserve" font-family="Pretendard" font-size="21" font-weight="800" letter-spacing="-0.6px"><tspan x="80.0206" y="47.2148">24dday</tspan></text>
+</g>
+<text id="Heading 1 &#226;&#134;&#146; &#236;&#178;&#152;&#236;&#157;&#140; &#236;&#152;&#164;&#236;&#133;&#168;&#234;&#181;&#176;&#236;&#154;&#148;!" fill="#191F28" style="white-space: pre" xml:space="preserve" font-family="Pretendard" font-size="26" font-weight="bold" letter-spacing="-0.2px"><tspan x="40" y="102.742">&#xcc98;&#xc74c; &#xc624;&#xc168;&#xad70;&#xc694;!</tspan></text>
+<text id="&#234;&#176;&#128;&#236;&#158;&#133;&#237;&#149;&#152;&#234;&#179;&#160; &#236;&#131;&#136; &#236;&#157;&#180;&#236;&#130;&#172;&#235;&#165;&#188; &#235;&#147;&#177;&#235;&#161;&#157;&#237;&#149;&#180;&#236;&#154;&#148;." fill="#8B95A1" style="white-space: pre" xml:space="preserve" font-family="Pretendard" font-size="14" letter-spacing="-0.2px"><tspan x="40" y="132.566">&#xac00;&#xc785;&#xd558;&#xace0; &#xc0c8; &#xc774;&#xc0ac;&#xb97c; &#xb4f1;&#xb85d;&#xd574;&#xc694;.</tspan></text>
+<g id="Background_2">
+<rect x="40" y="158.09" width="350" height="48.25" rx="16" fill="#EEF0F4"/>
+<text id="Button &#226;&#134;&#146; &#235;&#161;&#156;&#234;&#183;&#184;&#236;&#157;&#184;" fill="#4E5968" style="white-space: pre" xml:space="preserve" font-family="Pretendard" font-size="13.5" font-weight="bold" letter-spacing="-0.2px"><tspan x="111.356" y="186.889">&#xb85c;&#xadf8;&#xc778;</tspan></text>
+<g id="Button" filter="url(#filter1_d_22_4216)">
+<rect x="217" y="162.09" width="169" height="40.25" rx="12" fill="white" shape-rendering="crispEdges"/>
+<text id="&#237;&#154;&#140;&#236;&#155;&#144;&#234;&#176;&#128;&#236;&#158;&#133;" fill="#4B2BBF" style="white-space: pre" xml:space="preserve" font-family="Pretendard" font-size="13.5" font-weight="bold" letter-spacing="-0.2px"><tspan x="278.635" y="186.889">&#xd68c;&#xc6d0;&#xac00;&#xc785;</tspan></text>
+</g>
+</g>
+<g id="Background_3">
+<rect width="390" height="417.5" transform="translate(20 224.34)" fill="white"/>
+<text id="Label &#226;&#134;&#146; &#236;&#157;&#180;&#235;&#166;&#132;" fill="#4E5968" style="white-space: pre" xml:space="preserve" font-family="Pretendard" font-size="14" font-weight="600" letter-spacing="-0.2px"><tspan x="40" y="239.816">&#xc774;&#xb984;</tspan></text>
+<g id="Input">
+<rect x="40" y="253.34" width="350" height="52" rx="12" fill="#F2F4F6"/>
+<g id="Container">
+<text id="&#236;&#152;&#136;: &#236;&#156;&#160;&#236;&#152;&#129;" fill="#757575" style="white-space: pre" xml:space="preserve" font-family="Pretendard" font-size="16" letter-spacing="-0.2px"><tspan x="54" y="284.527">&#xc608;: &#xc720;&#xc601;</tspan></text>
+</g>
+</g>
+<text id="Label &#226;&#134;&#146; &#236;&#157;&#180;&#235;&#169;&#148;&#236;&#157;&#188;" fill="#4E5968" style="white-space: pre" xml:space="preserve" font-family="Pretendard" font-size="14" font-weight="600" letter-spacing="-0.2px"><tspan x="40" y="336.816">&#xc774;&#xba54;&#xc77c;</tspan></text>
+<g id="Input_2">
+<rect x="40" y="350.34" width="350" height="52" rx="12" fill="#F2F4F6"/>
+<g id="Container_2" clip-path="url(#clip3_22_4216)">
+<text id="you@example.com" fill="#757575" style="white-space: pre" xml:space="preserve" font-family="Pretendard" font-size="16" letter-spacing="-0.2px"><tspan x="54" y="381.527">you@example.com</tspan></text>
+</g>
+</g>
+<text id="Label &#226;&#134;&#146; &#235;&#185;&#132;&#235;&#176;&#128;&#235;&#178;&#136;&#237;&#152;&#184;" fill="#4E5968" style="white-space: pre" xml:space="preserve" font-family="Pretendard" font-size="14" font-weight="600" letter-spacing="-0.2px"><tspan x="40" y="433.816">&#xbe44;&#xbc00;&#xbc88;&#xd638;</tspan></text>
+<g id="Input_3">
+<rect x="40" y="447.34" width="350" height="52" rx="12" fill="#F2F4F6"/>
+<g id="Container_3">
+<text id="8&#236;&#158;&#144; &#236;&#157;&#180;&#236;&#131;&#129;" fill="#757575" style="white-space: pre" xml:space="preserve" font-family="Pretendard" font-size="16" letter-spacing="-0.2px"><tspan x="54" y="478.527">8&#xc790; &#xc774;&#xc0c1;</tspan></text>
+</g>
+</g>
+<g id="Button_2">
+<rect x="40" y="523.34" width="350" height="57.5" rx="16" fill="#7A4DFF"/>
+<text id="&#234;&#176;&#128;&#236;&#158;&#133;&#237;&#149;&#152;&#234;&#179;&#160; &#236;&#157;&#180;&#236;&#130;&#172; &#235;&#147;&#177;&#235;&#161;&#157;&#237;&#149;&#152;&#234;&#184;&#176;" fill="white" style="white-space: pre" xml:space="preserve" font-family="Pretendard" font-size="17" font-weight="bold" letter-spacing="-0.2px"><tspan x="138.879" y="557.383">&#xac00;&#xc785;&#xd558;&#xace0; &#xc774;&#xc0ac; &#xb4f1;&#xb85d;&#xd558;&#xae30;</tspan></text>
+</g>
+<text id="Button &#226;&#134;&#146; &#235;&#139;&#164;&#235;&#165;&#184; &#235;&#176;&#169;&#235;&#178;&#149;&#236;&#156;&#188;&#235;&#161;&#156; &#234;&#176;&#128;&#236;&#158;&#133;&#237;&#149;&#152;&#234;&#184;&#176;" fill="#8B95A1" style="white-space: pre" xml:space="preserve" font-family="Pretendard" font-size="14" font-weight="600" letter-spacing="-0.2px" text-decoration="underline"><tspan x="152.482" y="610.816">&#xb2e4;&#xb978; &#xbc29;&#xbc95;&#xc73c;&#xb85c; &#xac00;&#xc785;&#xd558;&#xae30;</tspan></text>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_22_4216" x="0" y="0" width="430" height="884" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="20" operator="erode" in="SourceAlpha" result="effect1_dropShadow_22_4216"/>
+<feOffset dy="20"/>
+<feGaussianBlur stdDeviation="20"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.156863 0 0 0 0 0.0784314 0 0 0 0 0.352941 0 0 0 0.35 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_22_4216"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_22_4216" result="shape"/>
+</filter>
+<filter id="filter1_d_22_4216" x="209" y="156.09" width="185" height="56.25" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="2"/>
+<feGaussianBlur stdDeviation="4"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.08 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_22_4216"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_22_4216" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_22_4216" x1="40" y1="24" x2="72" y2="56" gradientUnits="userSpaceOnUse">
+<stop stop-color="#9B6BFF"/>
+<stop offset="1" stop-color="#5B33E0"/>
+</linearGradient>
+<clipPath id="clip0_22_4216">
+<rect width="390" height="844" fill="white" transform="translate(20)"/>
+</clipPath>
+<clipPath id="clip1_22_4216">
+<rect width="390" height="844" fill="white" transform="translate(20)"/>
+</clipPath>
+<clipPath id="clip2_22_4216">
+<rect width="32" height="32" fill="white" transform="translate(40 24)"/>
+</clipPath>
+<clipPath id="clip3_22_4216">
+<rect width="322" height="19" fill="white" transform="translate(54 366.34)"/>
+</clipPath>
+</defs>
+</svg>

@@ -4,6 +4,7 @@
 
 - `index.html` — 프로토타입 (브라우저로 열면 바로 실행)
 - `PLANNING.md` — 기획 노트
+- `docs/process/README.md` — 디자인 과정 기록 (무엇을, 왜, 어떻게 바꿨는지)
 
 ## 이미지 출처
 index.html 안에 넣어 둔 업체 사진은 [Unsplash](https://unsplash.com) 무료 사진이에요 (Unsplash License, 프로토타입 시연용).

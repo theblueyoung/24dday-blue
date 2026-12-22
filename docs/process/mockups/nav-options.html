@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>하단 메뉴 시안</title>
+<style>
+:root{--ink:#29184D;--sub:#73658D;--bar:#2B1252}
+*{box-sizing:border-box}
+body{margin:0;padding:24px 16px 40px;font:15px/1.5 Pretendard,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;color:var(--ink);background:linear-gradient(145deg,#B697F2,#8B65DF 48%,#D9BAFF);min-height:100vh}
+h1{font-size:20px;margin:0 0 4px;color:#fff}p.lead{margin:0 0 20px;color:#F3EAFF;font-size:14px}
+.wrap{display:flex;flex-wrap:wrap;gap:22px;justify-content:center}
+.opt{width:340px;max-width:100%}
+.opt h2{font-size:16px;margin:0 0 2px;color:#fff}.opt .d{font-size:13px;color:#F3EAFF;margin:0 0 10px;min-height:40px}
+.ph{position:relative;height:300px;border-radius:30px;overflow:hidden;background:linear-gradient(160deg,#EEE4FF 0%,#DCC8FF 52%,#F1DDFF 100%);border:6px solid #2C1453;display:flex;flex-direction:column}
+.body{flex:1;padding:16px 14px 0;overflow:hidden}
+.card{background:rgba(255,255,255,.78);border:1px solid #fff;border-radius:20px;padding:14px;box-shadow:0 7px 20px rgba(75,42,119,.07)}
+.card b{display:block;font-size:15px;margin-bottom:8px}
+.li{display:flex;align-items:center;gap:10px;padding:9px 0;border-top:1px solid rgba(85,53,139,.12);font-size:13px}.li:first-of-type{border-top:0}
+.li i{width:18px;height:18px;border:1.6px solid #A492C2;border-radius:5px;flex:none}.li small{display:block;font-size:11px;color:var(--sub)}
+nav{position:relative;z-index:2;display:flex;background:var(--bar);padding:10px 6px 10px;--i:0}
+nav button{flex:1;position:relative;z-index:1;border:0;background:none;padding:4px 0;display:flex;flex-direction:column;align-items:center;gap:3px;font:600 11px/1.5 inherit;color:#CDB9F2;cursor:pointer}
+nav button svg{width:24px;height:24px;transition:transform .35s cubic-bezier(.3,1.4,.5,1)}
+nav button.on{color:#fff;font-weight:700}
+nav button span{transition:opacity .2s}
+.x{left:calc(6px + (100% - 12px) * (var(--i) + .5) / 5);transition:left .35s cubic-bezier(.3,1.2,.5,1)}
+.cir{position:absolute;width:50px;height:50px;margin-left:-25px;border-radius:50%;background:linear-gradient(145deg,#FF9BC8,#E4579C);box-shadow:0 6px 16px rgba(228,87,156,.45);pointer-events:none}
+.bump{position:absolute;pointer-events:none;margin-left:-75px;width:150px}.bump svg{display:block;width:100%;height:100%}
+/* 지금: 높이 올라옴 */
+.now .bump{top:-31px;height:32px}.now .cir{top:-25px}
+.now button.on svg{transform:translateY(-27px);color:#fff}
+/* A: 낮게 살짝 올라옴 */
+.a .bump{top:-15px;height:16px}.a .cir{top:-10px;width:48px;height:48px;margin-left:-24px}
+.a button.on svg{transform:translateY(-12px);color:#fff}
+/* B: 아래로 파임 */
+.b{padding-top:14px}
+.notch{position:absolute;top:-1px;height:47px;width:150px;margin-left:-75px;pointer-events:none}.notch svg{display:block;width:100%;height:100%}
+.bwrap{position:relative;z-index:2}
+.bwrap .cir{top:-14px;width:52px;height:52px;margin-left:-26px;z-index:3}
+.bwrap .cirI{position:absolute;top:-14px;width:52px;height:52px;margin-left:-26px;z-index:4;display:grid;place-items:center;color:#fff;pointer-events:none}
+.bwrap .cirI svg{width:24px;height:24px}
+.b button.on svg{opacity:0}.b button.on span{opacity:0}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.hint{margin:10px 0 0;font-size:12.5px;color:#F3EAFF}
+</style></head>
+<body>
+<h1>하단 메뉴 시안 비교</h1>
+<p class="lead">아래 메뉴 아이콘을 눌러 보면 움직임까지 볼 수 있어요. (앱에는 아직 적용 안 함)</p>
+<div class="wrap" id="wrap"></div>
+<script>
+const IC={home:'<path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/>',tl:'<rect x="4" y="5" width="16" height="15" rx="3"/><path d="M8 3v4M16 3v4M4 10h16"/>',fund:'<path d="M4 8a3 3 0 0 1 3-3h11v4"/><rect x="4" y="8" width="16" height="12" rx="3"/><circle cx="16" cy="14" r="1.2"/>',svc:'<path d="M4 9.5V20h16V9.5"/><path d="M3 9.5L5 4h14l2 5.5a2.5 2.5 0 0 1-4.5 1.3 2.5 2.5 0 0 1-4.5 0 2.5 2.5 0 0 1-4.5 0A2.5 2.5 0 0 1 3 9.5z"/><path d="M10 20v-5h4v5"/>',my:'<circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20c.8-3.8 3.8-5.8 7.5-5.8s6.7 2 7.5 5.8"/>'};
+const ic=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[k]}</svg>`;
+const T=[['home','홈'],['tl','일정'],['fund','자금'],['svc','서비스'],['my','마이']];
+const BUMP=(h)=>`<svg viewBox="0 0 150 ${h}" preserveAspectRatio="none"><path d="M0 ${h}C20 ${h} 28 ${h*.9} 37 ${h*.65}C47 ${h*.34} 58 1 75 1S103 ${h*.34} 113 ${h*.65}C122 ${h*.9} 130 ${h} 150 ${h}V${h+1}H0Z" fill="#2B1252"/></svg>`;
+const O=[
+ {c:'now',t:'지금 (참고)',d:'동그라미가 띠 위로 크게 솟아요. 가장 눈에 띄지만 화면 내용을 조금 덮어요.'},
+ {c:'a',t:'A. 낮게 살짝 올라오기',d:'첫 번째 사진처럼 띠가 조금만 솟고, 동그라미는 거의 띠 안에 있어요. 글씨도 그대로 보여요.'},
+ {c:'b',t:'B. 아래로 파이기',d:'두 번째 사진처럼 띠에 홈이 파이고 그 안에 동그라미가 떠 있어요. 선택한 탭 글씨는 숨겨져요.'}];
+const btns=()=>T.map((t,k)=>`<button data-k="${k}" class="${k===1?'on':''}">${ic(t[0])}<span>${t[1]}</span></button>`).join('');
+const body=`<div class="body"><div class="card"><b>지금 챙길 일</b><div class="li"><i></i><div>이삿짐센터 견적 비교<small>11/5 · D-day</small></div></div><div class="li"><i></i><div>인테리어 견적 받기<small>11/7 · D-2</small></div></div><div class="li"><i></i><div>주택담보대출 상담<small>11/7 · D-2</small></div></div></div></div>`;
+document.getElementById('wrap').innerHTML=O.map(o=>`<section class="opt"><h2>${o.t}</h2><p class="d">${o.d}</p><div class="ph">${body}${
+ o.c==='b'
+ ?`<div class="bwrap" style="--i:1"><span class="cir x"></span><span class="cirI x">${ic('tl')}</span><nav class="b" style="--i:1"><span class="notch x"><svg viewBox="0 0 150 46" preserveAspectRatio="none"><path d="M0 0C18 0 25 3 31 13C41 33 55 44 75 44S109 33 119 13C125 3 132 0 150 0V-1H0Z" fill="#EEDBFF"/></svg></span>${btns()}</nav></div>`
+ :`<nav class="${o.c}" style="--i:1"><span class="bump x">${BUMP(o.c==='a'?16:32)}</span><span class="cir x"></span>${btns()}</nav>`
+}</div></section>`).join('');
+document.querySelectorAll('.ph').forEach(ph=>ph.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=+b.dataset.k;
+ ph.querySelectorAll('[style*="--i"]').forEach(n=>n.style.setProperty('--i',k));
+ ph.querySelectorAll('nav button').forEach((x,j)=>x.classList.toggle('on',j===k));
+ const ci=ph.querySelector('.cirI');if(ci)ci.innerHTML=ic(T[k][0]);}));
+</script>
+</body></html>

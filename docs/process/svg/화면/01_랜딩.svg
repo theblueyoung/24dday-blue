@@ -1,0 +1,51 @@
+<svg width="430" height="884" viewBox="0 0 430 884" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="01 &#235;&#158;&#156;&#235;&#148;&#169;" filter="url(#filter0_d_22_4097)">
+<g clip-path="url(#clip0_22_4097)">
+<rect width="390" height="844" transform="translate(20)" fill="white"/>
+<g id="Background" clip-path="url(#clip1_22_4097)">
+<rect width="390" height="844" transform="translate(20)" fill="white"/>
+<g id="Button - &#235;&#136;&#140;&#235;&#159;&#172;&#236;&#132;&#156; &#236;&#139;&#156;&#236;&#158;&#145;&#237;&#149;&#152;&#234;&#184;&#176;">
+<rect width="390" height="844" transform="translate(20)" fill="url(#paint0_linear_22_4097)"/>
+<text id="24dday" fill="white" style="white-space: pre" xml:space="preserve" font-family="Pretendard" font-size="40" font-weight="800" letter-spacing="-1px"><tspan x="145.493" y="470.219">24dday</tspan></text>
+<rect id="Border" x="174" y="309" width="82" height="82" rx="29" stroke="white" stroke-opacity="0.55" stroke-width="2"/>
+<rect id="Border_2" x="174" y="309" width="82" height="82" rx="29" stroke="white" stroke-opacity="0.55" stroke-width="2"/>
+<g id="SVG" clip-path="url(#clip2_22_4097)">
+<path id="Vector" d="M231.8 308H198.2C184.282 308 173 319.282 173 333.2V366.8C173 380.718 184.282 392 198.2 392H231.8C245.718 392 257 380.718 257 366.8V333.2C257 319.282 245.718 308 231.8 308Z" fill="white"/>
+<path id="Vector_2" d="M224.45 332.15V325.85H231.17V338.45" fill="#6B3FF0"/>
+<path id="Vector_3" d="M188.75 351.05L215 327.95L241.25 351.05" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round" stroke="#6B3FF0"/>
+<path id="Vector_4" d="M196.1 346.85V371C196.1 371.836 196.432 372.637 197.023 373.227C197.613 373.818 198.415 374.15 199.25 374.15H230.75C231.586 374.15 232.387 373.818 232.977 373.227C233.568 372.637 233.9 371.836 233.9 371V346.85" stroke-width="5.46" stroke-linejoin="round" stroke="#6B3FF0"/>
+<path id="Vector_5" d="M204.92 357.56L211.85 364.49L224.87 351.05" stroke-width="5.88" stroke-linecap="round" stroke-linejoin="round" stroke="#FFD43B"/>
+</g>
+<text id="&#236;&#157;&#180;&#236;&#130;&#172;&#237;&#149;&#160; &#235;&#149;&#140; &#237;&#149;&#160; &#236;&#157;&#188;&#234;&#179;&#188; &#236;&#157;&#188;&#236;&#160;&#149;&#236;&#157;&#132; &#236;&#136;&#156;&#236;&#132;&#156;&#235;&#140;&#128;&#235;&#161;&#156; &#236;&#177;&#153;&#234;&#178;&#168;&#236;&#163;&#188;&#235;&#138;&#148; &#236;&#157;&#180;&#236;&#130;&#172; &#235;&#143;&#132;&#236;&#154;&#176;&#235;&#175;&#184;" opacity="0.95" fill="white" style="white-space: pre" xml:space="preserve" font-family="Pretendard" font-size="20" font-weight="600" letter-spacing="-0.2px"><tspan x="120.487" y="517.109">&#xc774;&#xc0ac;&#xd560; &#xb54c; &#xd560; &#xc77c;&#xacfc; &#xc77c;&#xc815;&#xc744;&#10;</tspan><tspan x="97.1322" y="546.109">&#xc21c;&#xc11c;&#xb300;&#xb85c; &#xcc59;&#xaca8;&#xc8fc;&#xb294; &#xc774;&#xc0ac; &#xb3c4;&#xc6b0;&#xbbf8;</tspan></text>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_22_4097" x="0" y="0" width="430" height="884" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="20" operator="erode" in="SourceAlpha" result="effect1_dropShadow_22_4097"/>
+<feOffset dy="20"/>
+<feGaussianBlur stdDeviation="20"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.156863 0 0 0 0 0.0784314 0 0 0 0 0.352941 0 0 0 0.35 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_22_4097"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_22_4097" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_22_4097" x1="36.5611" y1="-13.3072" x2="353.439" y2="857.307" gradientUnits="userSpaceOnUse">
+<stop stop-color="#8B5CFF"/>
+<stop offset="0.7" stop-color="#5B33E0"/>
+<stop offset="1" stop-color="#4320C4"/>
+</linearGradient>
+<clipPath id="clip0_22_4097">
+<rect width="390" height="844" fill="white" transform="translate(20)"/>
+</clipPath>
+<clipPath id="clip1_22_4097">
+<rect width="390" height="844" fill="white" transform="translate(20)"/>
+</clipPath>
+<clipPath id="clip2_22_4097">
+<rect width="84" height="84" fill="white" transform="translate(173 308)"/>
+</clipPath>
+</defs>
+</svg>
